@@ -14,3 +14,7 @@ def add(a: int, b: int):
 @app.get("/multiply/{a}/{b}")
 def multiply(a: int, b: int):
     return {"result": a * b}
+
+@app.get("/subtract/{a}/{b}")
+def subtract(a: int, b: int):
+    return {"result": a - b}
